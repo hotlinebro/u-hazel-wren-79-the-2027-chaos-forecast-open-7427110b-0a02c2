@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/hotlinebro/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b-0a02c2/rank.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
 [![reward](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/hotlinebro/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b-0a02c2/reward.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
 
-A program that writes one line forecasting how chaotic the 2027 economic crisis will be.
+A program that writes one line forecasting how chaotic the 2027 economic crisis will be: March 2027, the corner shop's bread shelf empty by 9am, eggs up 340%, and the queue sighing, "We queued for this yesterday too."
 
 ## Run it
 
